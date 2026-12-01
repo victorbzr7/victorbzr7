@@ -17,7 +17,6 @@
 
 - 🎓 Curso **Engenharia de Software** no Centro Universitário Ateneu (Fortaleza/CE).
 - 🛠️ Desenvolvo sistemas e sites, do modelo de dados até a tela usada no celular.
-- 🏢 Cuido da parte digital da **Vidraçaria Irmãos Bezerra**, a empresa da minha família: site, sistema de gestão e ferramentas internas.
 - 📌 Prefiro mostrar o estado real dos projetos a prometer funcionalidades que ainda não existem.
 - 🤝 Estou aberto a projetos, parcerias e oportunidades de estágio.
 
